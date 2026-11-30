@@ -19,8 +19,8 @@
 ### Applied AI Engineer — DIANA Student Robotics Team (Politecnico di Torino)
 *Oct 2023 – Jan 2026*
 - Built the computer vision pipeline for the rover's object-detection task.
-- Contributed to the team's 4th place out of 126 at the European Rover Challenge (ERC) 2025.
-- Collected field images of the probe, annotated them in CVAT and applied data augmentation.
+- Contributed to the team's 4th place out of 126 teams at the European Rover Challenge (ERC) 2025.
+- Collected field images of the probe, annotated them in CVAT, and applied data augmentation.
 - Trained a YOLOv8 probe-detection model on the annotated dataset using PyTorch.
 - Built an inverse-kinematics simulation in MATLAB/Simulink for a 6-DoF arm used to collect detected probes.
 - Worked across a multidisciplinary team to align vision tasks and meet competition deadlines.
@@ -28,7 +28,7 @@
 ## Projects
 ### SpaceX Launch Data Pipeline (2026)
 - Repository: https://github.com/sallyze/spacex-pipeline
-- Self-taught Docker, SQLAlchemy, and Streamlit to design a 4-stage Python pipeline: collect, clean, store, display.
+- Learned Docker, SQLAlchemy, and Streamlit for a 4-stage Python pipeline: collect, clean, store, display.
 - Collected data from a public REST API and cleaned it with Pandas.
 - Stored data on 205 launches in two PostgreSQL tables using SQLAlchemy.
 - Ran the database using Docker Compose for a repeatable setup.
@@ -37,14 +37,14 @@
 ### Triple DES (3DES) Encryption in Pure Python (2025)
 - Repository: https://github.com/sallyze/cryptography-Triple-DES
 - Implemented 3DES encryption and decryption from scratch in Python, with no external libraries.
-- Implemented the S-boxes, Feistel network, and ECB mode of operation.
+- Coded the S-boxes, Feistel network, and ECB mode of operation.
 
 ## Education
 - **BSc in Computer Engineering**, Politecnico di Torino, Turin — *Sep 2027 (expected)*
   - Relevant coursework: Databases, Algorithms & Data Structures, Object-Oriented Programming, Computer Architecture, Cybersecurity, Computer Networks
 
 ## Skills
-- **Programming & Data:** Python, Java, C, SQL, PostgreSQL, SQLAlchemy, MATLAB/Simulink
+- **Programming & Data:** Python, Java, C, C++, SQL, PostgreSQL, SQLAlchemy, MATLAB/Simulink
 - **AI & Computer Vision:** PyTorch, YOLOv8, OpenCV, NumPy, Pandas, CVAT
 - **Tools:** Docker, Streamlit, REST APIs, Git/GitHub, Linux CLI
 - **Languages:** Italian (A2, studying), English (C1, IELTS 7.0), Persian (native), Azerbaijani (C1)
