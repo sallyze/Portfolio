@@ -56,7 +56,7 @@ export const contacts: Contact[] = [
 export const experience = [
   {
     role: { en: 'Applied AI Engineer', it: 'Sviluppatrice di AI applicata' } satisfies Localized,
-    org: { en: 'DIANA Student Robotics Team', it: 'DIANA, team studentesco di robotica' } satisfies Localized,
+    org: { en: 'DIANA Student Robotics Team', it: 'DIANA (team studentesco di robotica)' } satisfies Localized,
     place: 'Politecnico di Torino',
     start: '2023-10',
     end: '2026-01',
@@ -66,11 +66,11 @@ export const experience = [
         it: 'Sviluppata la pipeline di visione artificiale del rover per il rilevamento di oggetti.',
       },
       {
-        en: 'Contributed to the team’s 4th place out of 126 at the European Rover Challenge (ERC) 2025.',
-        it: 'Contributo al 4º posto su 126 ottenuto dal team all’European Rover Challenge (ERC) 2025.',
+        en: 'Contributed to the team’s 4th place out of 126 teams at the European Rover Challenge (ERC) 2025.',
+        it: 'Contribuito al 4º posto su 126 squadre all’European Rover Challenge (ERC) 2025.',
       },
       {
-        en: 'Collected field images of the probe, annotated them in CVAT and applied data augmentation.',
+        en: 'Collected field images of the probe, annotated them in CVAT, and applied data augmentation.',
         it: 'Raccolte sul campo immagini della sonda e annotate in CVAT, applicando tecniche di data augmentation.',
       },
       {
@@ -83,7 +83,7 @@ export const experience = [
       },
       {
         en: 'Worked across a multidisciplinary team to align vision tasks and meet competition deadlines.',
-        it: 'Collaborazione in un team multidisciplinare per allineare le attività di visione e rispettare le scadenze di gara.',
+        it: 'Collaborato in un team multidisciplinare per allineare le attività di visione e rispettare le scadenze di gara.',
       },
     ] satisfies Localized[],
   },
@@ -97,7 +97,7 @@ export const projects = [
     repo: 'https://github.com/sallyze/spacex-pipeline',
     points: [
       {
-        en: 'Self-taught Docker, SQLAlchemy, and Streamlit to design a 4-stage Python pipeline: collect, clean, store, display.',
+        en: 'Learned Docker, SQLAlchemy, and Streamlit for a 4-stage Python pipeline: collect, clean, store, display.',
         it: 'Appresi in autonomia Docker, SQLAlchemy e Streamlit per progettare una pipeline Python in 4 fasi: raccolta, pulizia, archiviazione e visualizzazione.',
       },
       {
@@ -133,8 +133,8 @@ export const projects = [
         it: 'Implementate da zero la cifratura e la decifratura 3DES in Python, senza librerie esterne.',
       },
       {
-        en: 'Implemented the S-boxes, Feistel network, and ECB mode of operation.',
-        it: 'Implementate le S-box, la rete di Feistel e la modalità operativa ECB.',
+        en: 'Coded the S-boxes, Feistel network, and ECB mode of operation.',
+        it: 'Sviluppate le S-box, la rete di Feistel e la modalità operativa ECB.',
       },
     ] satisfies Localized[],
     stack: ['Python', { en: 'Cryptography', it: 'Crittografia' } satisfies Localized],
@@ -177,7 +177,7 @@ export const skillGroups: { name: Localized; icon: IconName; items: (string | Lo
   {
     name: { en: 'Programming & Data', it: 'Programmazione e dati' },
     icon: 'code',
-    items: ['Python', 'Java', 'C', 'SQL', 'PostgreSQL', 'SQLAlchemy', 'MATLAB/Simulink'],
+    items: ['Python', 'Java', 'C', 'C++', 'SQL', 'PostgreSQL', 'SQLAlchemy', 'MATLAB/Simulink'],
   },
   {
     name: { en: 'AI & Computer Vision', it: 'AI e visione artificiale' },
